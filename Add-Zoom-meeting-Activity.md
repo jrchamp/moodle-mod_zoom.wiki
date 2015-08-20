@@ -9,6 +9,8 @@
 ##  Zoom Meeting Setup
 
 ![Zoom Meeting Setup](https://docs.ccle.ucla.edu/w/File:Addingzoom.png)
+
+
 * Provide a **Topic** for the meeting (required field).
 * **Select a meeting date/time** and **duration.**
 * **Important:** Zoom's definition of a Recurring meeting is a meeting with no end date. In other words, the meeting "room" is always open/available.
