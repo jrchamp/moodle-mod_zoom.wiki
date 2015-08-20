@@ -20,5 +20,5 @@
 
 ***
 
-There are a number of optional settings for your Zoom meeting including: Grade, Common Module Settings and Restrict Access
-When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
+* There are a number of optional settings for your Zoom meeting including: Grade, Common Module Settings and Restrict Access
+* When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
