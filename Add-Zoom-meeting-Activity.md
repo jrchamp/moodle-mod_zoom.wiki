@@ -4,12 +4,7 @@
 4. Select **Zoom meeting** from the **Add an activity or resource** pop-up window (see below).
 5. Click **Add** and a new screen will appear.
 
-![Add a Zoom meeting Activity](https://docs.ccle.ucla.edu/w/File:Zoomactivitychooser.png)
-
 ##  Zoom Meeting Setup
-
-![Zoom Meeting Setup](https://docs.ccle.ucla.edu/w/File:Addingzoom.png)
-
 
 * Provide a **Topic** for the meeting (required field).
 * **Select a meeting date/time** and **duration.**
