@@ -10,7 +10,7 @@
 * **Select a meeting date/time** and **duration.**
 * **Important:** Zoom's definition of a Recurring meeting is a meeting with no end date. In other words, the meeting "room" is always open/available.
 * Select the **host** and **participant video** (ON/OFF) defaults for entering a Zoom meeting.
-* Select the **audio option** (Telephony/Voip/Both) for hosts and participants entering a Zoom meeting.
+* Select the **audio option** (Telephony/Voip/Both) for hosts and participants entering a Zoom meeting. Default is Both which allows participants to join through dial-into a number provided or join by web (Voip).
 * Be aware that checking the ****Enable join before host checkbox**** will allow attendees to join the meeting before the host or if the host cannot attend the meeting.
 * There are a number of optional settings for your Zoom meeting including: **Grade, Common Module Settings** and **Restrict Access**
 * When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
