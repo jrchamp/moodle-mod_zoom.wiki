@@ -16,6 +16,6 @@
 7. **Participants video:** choose whether a participant's video should be on or off when entering the meeting.
 8. **Audio options:** choose whether participants can join the meeting by phone, over the computer or use both options.
 9. **Meeting option:** select Enable join before host if you want attendees to be able to join the meeting before the host, or if the host cannot attend.
+10. * When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
 
 * There are a number of optional settings for your Zoom meeting including under **Grade, Common Module Settings** and **Restrict Access**
-* When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
