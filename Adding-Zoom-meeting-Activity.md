@@ -8,14 +8,14 @@
 
 * Provide a **Topic** for the meeting (required field).
 
-+ **When:** select a date and time for the meeting.
-+ **Duration:** specify how long the meeting will last.
-+ **Recurring meeting:** create a meeting with no end date (i.e., the meeting "room" is always open/available.
-+ **Password:** requires participants to input a password in order to access the meeting.
-+ **Host video:** choose whether the host's video should be on or off when entering the meeting.
-+ **Participants video:** choose whether a participant's video should be on or off when entering the meeting.
-+ **Audio options:** choose whether participants can join the meeting by phone, over the computer or use both options.
-+ **Meeting option:** select Enable join before host if you want attendees to be able to join the meeting before the host, or if the host cannot attend.
+1 **When:** select a date and time for the meeting.
+2 **Duration:** specify how long the meeting will last.
+3 **Recurring meeting:** create a meeting with no end date (i.e., the meeting "room" is always open/available.
+4 **Password:** requires participants to input a password in order to access the meeting.
+5 **Host video:** choose whether the host's video should be on or off when entering the meeting.
+6 **Participants video:** choose whether a participant's video should be on or off when entering the meeting.
+7 **Audio options:** choose whether participants can join the meeting by phone, over the computer or use both options.
+8 **Meeting option:** select Enable join before host if you want attendees to be able to join the meeting before the host, or if the host cannot attend.
 
 * There are a number of optional settings for your Zoom meeting including under **Grade, Common Module Settings** and **Restrict Access**
 * When you are done setting up your meeting, click either **Save and return to course** or **Save and display** to add your Zoom meeting to the course.
