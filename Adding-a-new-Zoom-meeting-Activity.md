@@ -7,7 +7,7 @@
 
 5. Click **Add** and a new screen will appear where you can create your Zoom meeting.
 
-##  Setting up a Zoom meeting
+##  Settings up a Zoom meeting
 
 1. Provide a **Topic** for the meeting (required field).
 
