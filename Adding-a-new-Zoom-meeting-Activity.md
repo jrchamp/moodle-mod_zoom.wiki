@@ -3,7 +3,7 @@
 3. Scroll to the bottom of the section you've selected and click on the **Add an activity or resource** button. 
 4. Select **Zoom meeting** from the **Add an activity or resource** pop-up window.
 
-![Zoomactivitychooser.png](https://docs.ccle.ucla.edu/w/File:Zoomactivitychooser.png)
+![Zoomactivitychooser.png](https://docs.ccle.ucla.edu/images/4/49/Zoomactivitychooser.png)
 
 5. Click **Add** and a new screen will appear where you can create your Zoom meeting.
 
@@ -11,11 +11,11 @@
 
 1. Provide a **Topic** for the meeting (required field).
 
-![Adding a new Zoom meeting](https://docs.ccle.ucla.edu/w/File:Azoom.png)
+![Adding a new Zoom meeting](https://docs.ccle.ucla.edu/images/d/df/Azoom.png)
 
 Setting for your meeting
 
-![Meetingzoomdetails.png](https://docs.ccle.ucla.edu/w/File:Meetingzoomdetails.png)
+![Meetingzoomdetails.png](https://docs.ccle.ucla.edu/images/d/d6/Meetingzoomdetails.png)
 
 2. **When:** select a date and time for the meeting.
 3. **Duration:** specify how long the meeting will last.
