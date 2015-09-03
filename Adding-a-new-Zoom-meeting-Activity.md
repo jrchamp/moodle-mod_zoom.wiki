@@ -7,13 +7,13 @@
 
 5. Click **Add** and a new screen will appear where you can create your Zoom meeting.
 
-##  Settings up a Zoom meeting
+##  Setting up a Zoom meeting
 
 1. Provide a **Topic** for the meeting (required field).
 
 ![Adding a new Zoom meeting](https://docs.ccle.ucla.edu/images/d/df/Azoom.png)
 
-Setting for your meeting
+Settings for your meeting
 
 ![Meetingzoomdetails.png](https://docs.ccle.ucla.edu/images/d/d6/Meetingzoomdetails.png)
 
