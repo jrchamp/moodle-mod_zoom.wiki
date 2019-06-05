@@ -10,7 +10,7 @@ Configurations for the Zoom Plugin can be found at: **Site Administration > Plug
 | Number of licenses |  | 0 |
 | Redefine licenses | If the number of your licenses exceeds those required, then when you create each new activity by the user, it will be assigned a PRO license by lowering the status of another user. The option is effective when the number of active PRO-licenses is more than 5. | No |
 
-**Default Zoom settings
+## Default Zoom settings
 These settings define the defaults for all new Zoom meetings and webinars.
 
 | Setting | Description | Default |
